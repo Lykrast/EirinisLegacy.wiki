@@ -1,1 +1,1 @@
-Welcome to the EirinisLegacy wiki!
+Welcome to the Eirini's Legacy wiki!
