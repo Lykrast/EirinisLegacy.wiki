@@ -1,7 +1,13 @@
 **Overview**
 
-* [Home](https://github.com/Lykrast/EirinisLegacy/wiki)
+* [[Home]]
 
 ## Content
 
-**Blocks**
+**Materials**
+
+* [[Petramite]]
+* [[Animite]]
+* [[Imbued Coal]]
+* [[Phantium]]
+* [[Spectral Residue]]
