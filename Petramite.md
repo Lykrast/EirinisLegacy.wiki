@@ -1,0 +1,1 @@
+Petramite is an orange rock, and is one of the main materials of the mod.
